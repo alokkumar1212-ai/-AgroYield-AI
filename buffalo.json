@@ -1,0 +1,256 @@
+{
+  "Banni": {
+    "Origin": "Kutch, Gujarat, India",
+    "Breed_Type": "Dairy",
+    "Advantage": "Good milk producer with high adaptability to harsh regions.",
+    "Milk_Yield_Per_Day": "8–12 liters",
+    "Milk_Fat_Content": "4.5–5.0%",
+    "Disease_Resistance": "High",
+    "Feed_Requirement": "Low",
+    "Maintenance_Level": "Low",
+    "Climate_Suitability": "Hot and arid regions",
+    "Survival": "Highly adapted to saline grasslands and drought.",
+    "Primary_Use": "Milk production",
+    "Temperament": "Calm"
+  },
+
+  "Bargur": {
+    "Origin": "Tamil Nadu, India",
+    "Breed_Type": "Draught",
+    "Advantage": "Fast, agile cattle with strong draught ability.",
+    "Milk_Yield_Per_Day": "Low (1–2 liters)",
+    "Milk_Fat_Content": "3.5–4.0%",
+    "Disease_Resistance": "High",
+    "Feed_Requirement": "Low",
+    "Maintenance_Level": "Low",
+    "Climate_Suitability": "Hilly and forest regions",
+    "Survival": "Thrives in hilly terrain with minimal care.",
+    "Primary_Use": "Agricultural work",
+    "Temperament": "Aggressive but efficient"
+  },
+
+  "Bhadwari": {
+    "Origin": "Uttar Pradesh & Madhya Pradesh, India",
+    "Breed_Type": "Dairy",
+    "Advantage": "High milk fat content suitable for ghee production.",
+    "Milk_Yield_Per_Day": "4–6 liters",
+    "Milk_Fat_Content": "6.5–8.0%",
+    "Disease_Resistance": "High",
+    "Feed_Requirement": "Low",
+    "Maintenance_Level": "Low",
+    "Climate_Suitability": "Hot regions",
+    "Survival": "Highly tolerant to heat and rough fodder.",
+    "Primary_Use": "Milk production",
+    "Temperament": "Calm"
+  },
+
+  "Chhattisgarhi": {
+    "Origin": "Chhattisgarh, India",
+    "Breed_Type": "Dual-purpose",
+    "Advantage": "Suitable for both farming work and milk.",
+    "Milk_Yield_Per_Day": "3–5 liters",
+    "Milk_Fat_Content": "4.0–4.5%",
+    "Disease_Resistance": "Moderate",
+    "Feed_Requirement": "Low",
+    "Maintenance_Level": "Low",
+    "Climate_Suitability": "Tropical regions",
+    "Survival": "Well adapted to tropical climate.",
+    "Primary_Use": "Milk and draught",
+    "Temperament": "Calm"
+  },
+
+  "Chilika": {
+    "Origin": "Odisha, India",
+    "Breed_Type": "Draught",
+    "Advantage": "Strong cattle suitable for wetland farming.",
+    "Milk_Yield_Per_Day": "Low (2–3 liters)",
+    "Milk_Fat_Content": "3.5–4.0%",
+    "Disease_Resistance": "High",
+    "Feed_Requirement": "Low",
+    "Maintenance_Level": "Low",
+    "Climate_Suitability": "Coastal and humid regions",
+    "Survival": "Highly tolerant to wet and saline conditions.",
+    "Primary_Use": "Agricultural work",
+    "Temperament": "Hardy"
+  },
+
+  "Gojri": {
+    "Origin": "Jammu & Kashmir, India",
+    "Breed_Type": "Dual-purpose",
+    "Advantage": "Useful for milk and transport in hilly areas.",
+    "Milk_Yield_Per_Day": "3–5 liters",
+    "Milk_Fat_Content": "4.5–5.0%",
+    "Disease_Resistance": "High",
+    "Feed_Requirement": "Low",
+    "Maintenance_Level": "Low",
+    "Climate_Suitability": "Hilly regions",
+    "Survival": "Adapted to cold and mountainous terrain.",
+    "Primary_Use": "Milk and transport",
+    "Temperament": "Hardy"
+  },
+
+  "Jaffarabadi": {
+    "Origin": "Gujarat, India",
+    "Breed_Type": "Dairy",
+    "Advantage": "Large buffalo breed with high milk yield.",
+    "Milk_Yield_Per_Day": "10–15 liters",
+    "Milk_Fat_Content": "6.0–7.5%",
+    "Disease_Resistance": "High",
+    "Feed_Requirement": "High",
+    "Maintenance_Level": "Moderate",
+    "Climate_Suitability": "Hot and humid regions",
+    "Survival": "Well adapted to tropical climates.",
+    "Primary_Use": "Milk production",
+    "Temperament": "Calm"
+  },
+
+  "Kalahandi": {
+    "Origin": "Odisha, India",
+    "Breed_Type": "Draught",
+    "Advantage": "Strong cattle for traditional farming.",
+    "Milk_Yield_Per_Day": "Low (2–3 liters)",
+    "Milk_Fat_Content": "3.5–4.0%",
+    "Disease_Resistance": "Moderate",
+    "Feed_Requirement": "Low",
+    "Maintenance_Level": "Low",
+    "Climate_Suitability": "Dry regions",
+    "Survival": "Adapted to dry and resource-poor areas.",
+    "Primary_Use": "Agricultural work",
+    "Temperament": "Hardy"
+  },
+
+  "Luit": {
+    "Origin": "Assam, India",
+    "Breed_Type": "Dairy",
+    "Advantage": "Indigenous cattle with good milk quality.",
+    "Milk_Yield_Per_Day": "3–5 liters",
+    "Milk_Fat_Content": "4.5–5.0%",
+    "Disease_Resistance": "High",
+    "Feed_Requirement": "Low",
+    "Maintenance_Level": "Low",
+    "Climate_Suitability": "Humid regions",
+    "Survival": "Well adapted to humid and flood-prone areas.",
+    "Primary_Use": "Milk production",
+    "Temperament": "Calm"
+  },
+
+  "Marathwada": {
+    "Origin": "Maharashtra, India",
+    "Breed_Type": "Dual-purpose",
+    "Advantage": "Hardy cattle suitable for dry farming.",
+    "Milk_Yield_Per_Day": "4–6 liters",
+    "Milk_Fat_Content": "4.0–4.5%",
+    "Disease_Resistance": "Moderate",
+    "Feed_Requirement": "Low",
+    "Maintenance_Level": "Low",
+    "Climate_Suitability": "Dry regions",
+    "Survival": "Thrives in drought-prone areas.",
+    "Primary_Use": "Milk and draught",
+    "Temperament": "Strong"
+  },
+
+  "Mehsana": {
+    "Origin": "Gujarat, India",
+    "Breed_Type": "Dairy",
+    "Advantage": "High milk yielding buffalo breed.",
+    "Milk_Yield_Per_Day": "12–18 liters",
+    "Milk_Fat_Content": "6.0–7.0%",
+    "Disease_Resistance": "High",
+    "Feed_Requirement": "High",
+    "Maintenance_Level": "Moderate",
+    "Climate_Suitability": "Hot regions",
+    "Survival": "Well adapted to tropical climate.",
+    "Primary_Use": "Milk production",
+    "Temperament": "Calm"
+  },
+
+  "Murrah": {
+    "Origin": "Haryana, India",
+    "Breed_Type": "Dairy",
+    "Advantage": "Excellent milk yield with high fat content.",
+    "Milk_Yield_Per_Day": "15–20 liters",
+    "Milk_Fat_Content": "7.0–8.0%",
+    "Disease_Resistance": "High",
+    "Feed_Requirement": "High",
+    "Maintenance_Level": "Moderate",
+    "Climate_Suitability": "Wide climatic adaptability",
+    "Survival": "Highly adaptable and disease resistant.",
+    "Primary_Use": "Milk production",
+    "Temperament": "Docile"
+  },
+
+  "Nagpuri": {
+    "Origin": "Maharashtra, India",
+    "Breed_Type": "Draught",
+    "Advantage": "Strong cattle used for agricultural work.",
+    "Milk_Yield_Per_Day": "Low (2–3 liters)",
+    "Milk_Fat_Content": "3.5–4.0%",
+    "Disease_Resistance": "Moderate",
+    "Feed_Requirement": "Low",
+    "Maintenance_Level": "Low",
+    "Climate_Suitability": "Hot regions",
+    "Survival": "Adapted to hot and dry climates.",
+    "Primary_Use": "Agricultural work",
+    "Temperament": "Strong"
+  },
+
+  "Nili-Ravi": {
+    "Origin": "Punjab region (India & Pakistan)",
+    "Breed_Type": "Dairy",
+    "Advantage": "High milk yield buffalo with good fat content.",
+    "Milk_Yield_Per_Day": "12–18 liters",
+    "Milk_Fat_Content": "6.0–7.0%",
+    "Disease_Resistance": "High",
+    "Feed_Requirement": "High",
+    "Maintenance_Level": "Moderate",
+    "Climate_Suitability": "Hot and humid regions",
+    "Survival": "Well adapted to plains and river basins.",
+    "Primary_Use": "Milk production",
+    "Temperament": "Calm"
+  },
+
+  "Pandharpuri": {
+    "Origin": "Maharashtra, India",
+    "Breed_Type": "Dairy",
+    "Advantage": "Tall buffalo breed with good milk yield.",
+    "Milk_Yield_Per_Day": "10–14 liters",
+    "Milk_Fat_Content": "6.0–7.0%",
+    "Disease_Resistance": "High",
+    "Feed_Requirement": "High",
+    "Maintenance_Level": "Moderate",
+    "Climate_Suitability": "Dry regions",
+    "Survival": "Adapted to dry and semi-arid areas.",
+    "Primary_Use": "Milk production",
+    "Temperament": "Calm"
+  },
+
+  "Surti": {
+    "Origin": "Gujarat, India",
+    "Breed_Type": "Dairy",
+    "Advantage": "Efficient milk producer with good fat content.",
+    "Milk_Yield_Per_Day": "8–12 liters",
+    "Milk_Fat_Content": "7.0–8.0%",
+    "Disease_Resistance": "High",
+    "Feed_Requirement": "Moderate",
+    "Maintenance_Level": "Moderate",
+    "Climate_Suitability": "Hot regions",
+    "Survival": "Adapted to tropical climate.",
+    "Primary_Use": "Milk production",
+    "Temperament": "Docile"
+  },
+
+  "Toda": {
+    "Origin": "Nilgiri Hills, Tamil Nadu, India",
+    "Breed_Type": "Dairy",
+    "Advantage": "Hardy buffalo adapted to high-altitude regions.",
+    "Milk_Yield_Per_Day": "Low (3–4 liters)",
+    "Milk_Fat_Content": "7.5–8.5%",
+    "Disease_Resistance": "High",
+    "Feed_Requirement": "Low",
+    "Maintenance_Level": "Low",
+    "Climate_Suitability": "Cold and hilly regions",
+    "Survival": "Highly adapted to cold and mountainous terrain.",
+    "Primary_Use": "Milk production",
+    "Temperament": "Calm"
+  }
+}

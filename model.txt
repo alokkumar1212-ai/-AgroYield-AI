@@ -1,0 +1,5 @@
+mobilenet
+xception
+dynov2
+dynov3
+vg16
